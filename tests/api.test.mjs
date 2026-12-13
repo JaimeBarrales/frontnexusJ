@@ -15,7 +15,7 @@ import {
 import { normalizarCampana } from "../public/js/formato.js";
 
 test("dashboard usa la ruta agregada del dominio", () => {
-  assert.equal(RUTAS.dashboard, "/api/dashboard");
+  assert.equal(RUTAS.dashboard, "/api/metricas");
 });
 
 function respuesta(status, cuerpo) {
